@@ -6,7 +6,6 @@ import io
 # Page configuration
 st.set_page_config(
     page_title="LaTeX OCR with Qwen 3.5",
-    page_icon="🦙",
     layout="wide",
     initial_sidebar_state="expanded",
 )
